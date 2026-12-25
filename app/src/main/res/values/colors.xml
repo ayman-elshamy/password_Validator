@@ -2,4 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="weakPassword">#ff0000</color>
+    <color name="mediumPassword">#f09b05</color>
+    <color name="strongPassword">#04de3b</color>
 </resources>
